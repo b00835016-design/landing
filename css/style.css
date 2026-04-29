@@ -1,0 +1,42 @@
+
+/* Import google fonts */
+@import url("https://fonts.googleapis.com/css?family=Lora|Roboto");
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+
+/* Import all components files */
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/container.css");
+@import url("components/card.css");
+
+/* General style rules for fonts and colours */
+
+body {
+  background-color: #F9F8F8;
+  font-family: Lora, serif;
+  font-size: 18px;
+  margin: 0px;
+}
+
+h1{
+  font-family: Impact;
+  }
+
+h2 {
+  font-family: Bebas Neue;
+  color: #503C3C;
+}
+
+h3 {
+  font-family: Lora, serif;
+  }
+
+p{
+  color: #503C3C;
+  max-width: 700px;
+}
+
+a{
+  text-decoration: none;
+}

@@ -1,0 +1,23 @@
+.container {
+  width: 700px;
+  margin: 80px auto;
+}
+
+@media(max-width: 960px){   /*para que se adapte a el tamaño de las pantallas*/
+  .container{
+    width: 700px;
+  }
+}
+
+
+@media(max-width: 720px){   /*hay que ir de mas grande a más pequeño*/
+  .container{
+    width: 600px;
+  }
+}
+
+@media(max-width: 540px){
+  .container{
+    width: 400px;
+  }
+}
